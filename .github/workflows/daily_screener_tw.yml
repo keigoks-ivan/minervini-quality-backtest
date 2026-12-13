@@ -129,6 +129,15 @@ jobs:
           else
             git commit -m "QGM TW screener update $(date -u +%Y-%m-%d)"
             # Rebase onto remote in case US workflow pushed concurrently
-            git pull --rebase
-            git push
+            # fab 整天有人推，抓完到推出去之間會被搶先（2026-12-12 失敗原因）：被擋就重抓重推，最多 6 次
+            for i in 1 2 3 4 5 6; do
+              git pull --rebase --no-tags origin main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push attempt $i rejected; retrying..."
+              sleep $((RANDOM % 15 + 3))
+            done
+            echo "Push failed after 6 attempts"
+            exit 1
           fi
