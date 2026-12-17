@@ -65,6 +65,7 @@ AI 信用監測／台股籌碼／韓股籌碼／全球市場／產業板塊)。c
 2026-11-21 補：研究 ▾ 下拉緊接「CAN SLIM 選股」之後新增「大跌領導股」(/leaders/)——canonical 同日同步，已驗證 byte-identical（us/tw 兩塊）。
 2026-12-07 補：研究 ▾ 下拉緊接「大跌領導股」之後新增「個股燈號」(/lamps/)——canonical 同日同步，已驗證 byte-identical（us/tw 兩塊）。
 2026-12-08 補：美術改版 D（深藍典藏）——canonical 只改 NAV_STYLE，us/tw 兩塊的 <style id="imq-nav-style"> 整段同步，選單與 script 不變，已驗證 byte-identical（us/tw 兩塊）；inject_nav.py 直接讀本檔 NAV_BLOCKS，不另存副本。
+2026-12-17 補：市場 ▾ 在「每日簡報」之後新增「每日功課」(/homework/)；研究 ▾ 在「個股儀表板」之後新增「護城河資料庫」(/moat/)、移除「研究清單」(/t/)——canonical 同日同步，已驗證 byte-identical。
 """
 
 # market -> canonical header block ('us' -> /qgm/ active, 'tw' -> /qgm-tw/ active)
@@ -122,6 +123,7 @@ NAV_BLOCKS = {
           <a href="/market/">市況主控台</a>
           <a href="/intel/">情報監視器</a>
           <a href="/briefing/">每日簡報</a>
+          <a href="/homework/">每日功課</a>
           <a href="/rotation/radar.html">資產輪動雷達</a>
           <a href="/markets.html">風險偏好儀表</a>
           <a href="/earnings/">財報分析</a>
@@ -142,7 +144,7 @@ NAV_BLOCKS = {
         <button type="button" class="imq-dd-btn">研究<span class="imq-caret">▾</span></button>
         <div class="imq-dd-menu">
           <a href="/stock-dash/">個股儀表板</a>
-          <a href="/t/">研究清單</a>
+          <a href="/moat/">護城河資料庫</a>
           <a href="/dd-screener/">DD Screener</a>
           <a href="/screeners.html">RS 排行</a>
           <a href="/canslim/">CAN SLIM 選股</a>
@@ -226,6 +228,7 @@ NAV_BLOCKS = {
           <a href="/market/">市況主控台</a>
           <a href="/intel/">情報監視器</a>
           <a href="/briefing/">每日簡報</a>
+          <a href="/homework/">每日功課</a>
           <a href="/rotation/radar.html">資產輪動雷達</a>
           <a href="/markets.html">風險偏好儀表</a>
           <a href="/earnings/">財報分析</a>
@@ -246,7 +249,7 @@ NAV_BLOCKS = {
         <button type="button" class="imq-dd-btn">研究<span class="imq-caret">▾</span></button>
         <div class="imq-dd-menu">
           <a href="/stock-dash/">個股儀表板</a>
-          <a href="/t/">研究清單</a>
+          <a href="/moat/">護城河資料庫</a>
           <a href="/dd-screener/">DD Screener</a>
           <a href="/screeners.html">RS 排行</a>
           <a href="/canslim/">CAN SLIM 選股</a>
