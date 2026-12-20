@@ -66,6 +66,7 @@ AI 信用監測／台股籌碼／韓股籌碼／全球市場／產業板塊)。c
 2026-12-07 補：研究 ▾ 下拉緊接「大跌領導股」之後新增「個股燈號」(/lamps/)——canonical 同日同步，已驗證 byte-identical（us/tw 兩塊）。
 2026-12-08 補：美術改版 D（深藍典藏）——canonical 只改 NAV_STYLE，us/tw 兩塊的 <style id="imq-nav-style"> 整段同步，選單與 script 不變，已驗證 byte-identical（us/tw 兩塊）；inject_nav.py 直接讀本檔 NAV_BLOCKS，不另存副本。
 2026-12-17 補：市場 ▾ 在「每日簡報」之後新增「每日功課」(/homework/)；研究 ▾ 在「個股儀表板」之後新增「護城河資料庫」(/moat/)、移除「研究清單」(/t/)——canonical 同日同步，已驗證 byte-identical。
+2026-12-20 補：研究 ▾ 移除「個股裁決實績」(/track-record/，頁面已撤下)；首頁之後補上 12-18 的「台股專區」(/tw/)——canonical 同步，已驗證 byte-identical。
 """
 
 # market -> canonical header block ('us' -> /qgm/ active, 'tw' -> /qgm-tw/ active)
@@ -117,6 +118,7 @@ NAV_BLOCKS = {
     <a class="imq-logo" href="/">InvestMQuest<span>.</span> Research</a>
     <nav class="imq-menu">
       <a href="/">首頁</a>
+      <a href="/tw/">台股專區</a>
       <div class="imq-dd">
         <button type="button" class="imq-dd-btn">市場<span class="imq-caret">▾</span></button>
         <div class="imq-dd-menu">
@@ -154,7 +156,6 @@ NAV_BLOCKS = {
           <a href="/active-etf/">主動式 ETF</a>
           <a href="/id/">產業研究</a>
           <a href="/ideas/">投資想法</a>
-          <a href="/track-record/">個股裁決實績</a>
         </div>
       </div>
       <a href="/cockpit/" class="active">選股</a>
@@ -222,6 +223,7 @@ NAV_BLOCKS = {
     <a class="imq-logo" href="/">InvestMQuest<span>.</span> Research</a>
     <nav class="imq-menu">
       <a href="/">首頁</a>
+      <a href="/tw/">台股專區</a>
       <div class="imq-dd">
         <button type="button" class="imq-dd-btn">市場<span class="imq-caret">▾</span></button>
         <div class="imq-dd-menu">
@@ -259,7 +261,6 @@ NAV_BLOCKS = {
           <a href="/active-etf/">主動式 ETF</a>
           <a href="/id/">產業研究</a>
           <a href="/ideas/">投資想法</a>
-          <a href="/track-record/">個股裁決實績</a>
         </div>
       </div>
       <a href="/cockpit/" class="active">選股</a>
